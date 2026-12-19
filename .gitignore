@@ -1,0 +1,10 @@
+Debug/
+Release/
+*.o
+*.d
+*.axf
+*.elf
+*.map
+*.uvguix.*
+*.launch
+__pycache__/

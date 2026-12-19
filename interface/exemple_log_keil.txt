@@ -1,0 +1,87 @@
+[     0 ms] Gestion : parking inactif (aucun evenement)
+[  1000 ms] Etat    : 10/10 places libres
+[  1203 ms] Gestion : ENTREE voiture 1 (VIP) -> places libres = 9
+[  1203 ms] Barriere: OUVERTE
+[  1703 ms] Barriere: FERMEE
+[  1510 ms] Gestion : ENTREE voiture 2 -> places libres = 8
+[  1510 ms] Barriere: OUVERTE
+[  2010 ms] Barriere: FERMEE
+[  2000 ms] Etat    : 8/10 places libres
+[  2344 ms] Gestion : SORTIE voiture 1 (VIP), duree 1s, tarif 0 -> places libres = 9
+[  2890 ms] Gestion : ENTREE voiture 3 -> places libres = 8
+[  2890 ms] Barriere: OUVERTE
+[  3000 ms] Etat    : 8/10 places libres
+[  3390 ms] Barriere: FERMEE
+[  3777 ms] Gestion : ENTREE voiture 4 -> places libres = 7
+[  3777 ms] Barriere: OUVERTE
+[  4000 ms] Etat    : 7/10 places libres
+[  4277 ms] Barriere: FERMEE
+[  4655 ms] Gestion : ENTREE voiture 5 -> places libres = 6
+[  4655 ms] Barriere: OUVERTE
+[  5000 ms] Etat    : 6/10 places libres
+[  5155 ms] Barriere: FERMEE
+[  5320 ms] Gestion : ENTREE voiture 6 (VIP) -> places libres = 5
+[  5320 ms] Barriere: OUVERTE
+[  5820 ms] Barriere: FERMEE
+[  6000 ms] Etat    : 5/10 places libres
+[  6244 ms] Gestion : ENTREE voiture 7 -> places libres = 4
+[  6244 ms] Barriere: OUVERTE
+[  6744 ms] Barriere: FERMEE
+[  6890 ms] Gestion : SORTIE voiture 2, duree 5s, tarif 10 -> places libres = 5
+[  7000 ms] Etat    : 5/10 places libres
+[  7512 ms] Gestion : ENTREE voiture 8 -> places libres = 4
+[  7512 ms] Barriere: OUVERTE
+[  8000 ms] Etat    : 4/10 places libres
+[  8012 ms] Barriere: FERMEE
+[  8345 ms] Gestion : SORTIE voiture 3, duree 6s, tarif 12 -> places libres = 5
+[  8901 ms] Gestion : ENTREE voiture 9 -> places libres = 4
+[  8901 ms] Barriere: OUVERTE
+[  9000 ms] Etat    : 4/10 places libres
+[  9401 ms] Barriere: FERMEE
+[  9660 ms] Gestion : ENTREE voiture 10 -> places libres = 3
+[  9660 ms] Barriere: OUVERTE
+[ 10000 ms] Etat    : 3/10 places libres
+[ 10000 ms] === STATS : entrees=10 sorties=3 refusees=0 perdues=0 occupation=70% ===
+[ 10160 ms] Barriere: FERMEE
+[ 10488 ms] Gestion : SORTIE voiture 4, duree 7s, tarif 14 -> places libres = 4
+[ 10777 ms] Gestion : ENTREE voiture 11 -> places libres = 3
+[ 10777 ms] Barriere: OUVERTE
+[ 11000 ms] Etat    : 3/10 places libres
+[ 11277 ms] Barriere: FERMEE
+[ 11903 ms] Gestion : ENTREE voiture 12 -> places libres = 2
+[ 11903 ms] Barriere: OUVERTE
+[ 12000 ms] Etat    : 2/10 places libres
+[ 12403 ms] Barriere: FERMEE
+[ 12660 ms] Gestion : SORTIE voiture 5, duree 8s, tarif 16 -> places libres = 3
+[ 13000 ms] Etat    : 3/10 places libres
+[ 13333 ms] Gestion : ENTREE voiture 13 (VIP) -> places libres = 2
+[ 13333 ms] Barriere: OUVERTE
+[ 13833 ms] Barriere: FERMEE
+[ 14000 ms] Etat    : 2/10 places libres
+[ 14556 ms] Gestion : ENTREE voiture 14 -> places libres = 1
+[ 14556 ms] Barriere: OUVERTE
+[ 15000 ms] Etat    : 1/10 places libres
+[ 15056 ms] Barriere: FERMEE
+[ 15222 ms] Gestion : SORTIE voiture 6 (VIP), duree 10s, tarif 0 -> places libres = 2
+[ 15889 ms] Gestion : ENTREE voiture 15 -> places libres = 1
+[ 15889 ms] Barriere: OUVERTE
+[ 16000 ms] Etat    : 1/10 places libres
+[ 16389 ms] Barriere: FERMEE
+[ 16945 ms] Gestion : ENTREE voiture 16 -> places libres = 0
+[ 16945 ms] Barriere: OUVERTE
+[ 17000 ms] Etat    : 0/10 places libres
+[ 17445 ms] Barriere: FERMEE
+[ 17778 ms] Gestion : SORTIE voiture 7, duree 11s, tarif 22 -> places libres = 1
+[ 18000 ms] Etat    : 1/10 places libres
+[ 18556 ms] Gestion : ENTREE voiture 17 -> places libres = 0
+[ 18556 ms] Barriere: OUVERTE
+[ 19000 ms] Etat    : 0/10 places libres
+[ 19056 ms] Barriere: FERMEE
+[ 19333 ms] Gestion : SORTIE voiture 8, duree 12s, tarif 24 -> places libres = 1
+[ 20000 ms] Etat    : 1/10 places libres
+[ 20000 ms] === STATS : entrees=17 sorties=8 refusees=0 perdues=0 occupation=90% ===
+[ 20110 ms] Gestion : ENTREE voiture 18 -> places libres = 0
+[ 20110 ms] Barriere: OUVERTE
+[ 20610 ms] Barriere: FERMEE
+[ 20888 ms] Gestion : SORTIE voiture 9, duree 12s, tarif 24 -> places libres = 1
+[ 21000 ms] Etat    : 1/10 places libres
